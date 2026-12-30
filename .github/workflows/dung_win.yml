@@ -1,0 +1,11 @@
+# Chi dung ban Windows cua fork (co X2D), khong dong toi ma nguon
+name: Dung Windows
+on:
+  push:
+    branches: [dung-win-x2d]
+  workflow_dispatch:
+jobs:
+  win:
+    uses: ./.github/workflows/build_check_cache.yml
+    with:
+      os: windows-latest
